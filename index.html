@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Магазин кроссовок</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            width: 100%;
+        }
+        .product-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        .product-image {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 80px;
+        }
+        .product-info {
+            padding: 20px;
+        }
+        .product-title {
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .product-desc {
+            color: #666;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        .size-select {
+            margin: 15px 0;
+        }
+        .size-select label {
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        select {
+            padding: 8px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+        .price {
+            font-size: 28px;
+            font-weight: bold;
+            color: #667eea;
+            margin: 15px 0;
+        }
+        .buy-btn {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-size: 16px;
+            width: 100%;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .buy-btn:hover {
+            background: #764ba2;
+        }
+        @media (max-width: 768px) {
+            .products { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="products">
+        <div class="product-card">
+            <div class="product-image">👟</div>
+            <div class="product-info">
+                <div class="product-title">Кроссовки Urban Run</div>
+                <div class="product-desc">Лёгкие и дышащие. Подходят для бега и повседневной носки.</div>
+                <div class="size-select">
+                    <label>Размер:</label>
+                    <select>
+                        <option>39</option>
+                        <option>40</option>
+                        <option>41</option>
+                        <option>42</option>
+                        <option>43</option>
+                    </select>
+                </div>
+                <div class="price">4 990 ₽</div>
+                <button class="buy-btn">Купить</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">🥾</div>
+            <div class="product-info">
+                <div class="product-title">Ботинки Trekker</div>
+                <div class="product-desc">Для активного отдыха и прогулок по городу. Надёжная подошва.</div>
+                <div class="size-select">
+                    <label>Размер:</label>
+                    <select>
+                        <option>40</option>
+                        <option>41</option>
+                        <option>42</option>
+                        <option>43</option>
+                        <option>44</option>
+                    </select>
+                </div>
+                <div class="price">6 490 ₽</div>
+                <button class="buy-btn">Купить</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">👞</div>
+            <div class="product-info">
+                <div class="product-title">Туфли Classic</div>
+                <div class="product-desc">Элегантная модель для офиса и важных встреч.</div>
+                <div class="size-select">
+                    <label>Размер:</label>
+                    <select>
+                        <option>39</option>
+                        <option>40</option>
+                        <option>41</option>
+                        <option>42</option>
+                    </select>
+                </div>
+                <div class="price">5 990 ₽</div>
+                <button class="buy-btn">Купить</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
